@@ -169,7 +169,31 @@
     #photo-count { margin: 0 0 16px; color: #ddd; }
     .close-lightbox, .lightbox-nav { border: 0; font-family: inherit; }
     @media (max-width: 900px) { .masonry-grid { column-count: 2; } }
-    @media (max-width: 600px) { .masonry-grid { column-count: 1; } }
+    @media (max-width: 768px) {
+      html, body { overflow-x: clip; }
+      .filter-bar {
+        justify-content: flex-start;
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        padding: 16px 12px;
+        gap: 8px;
+      }
+      .filter-bar::-webkit-scrollbar { display: none; }
+      .filter-btn {
+        flex: 0 0 auto;
+        white-space: nowrap;
+        padding: 10px 18px;
+        min-height: 44px;
+      }
+      .portfolio-header { padding: 96px 16px 32px; }
+    }
+    @media (max-width: 600px) {
+      .masonry-container { padding: 24px 12px; }
+      .masonry-grid { column-count: 2; column-gap: 10px; }
+      .masonry-item { margin-bottom: 10px; }
+    }
   </style>
 </head>
 <body>
@@ -177,6 +201,11 @@
   <nav class="navbar">
     <div class="nav-container">
       <a href="index.html" class="brand">HIRSTY PRODUCTIONS</a>
+      <button class="mobile-menu-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
       <div class="nav-links">
         <a href="index.html" class="nav-link">Home</a>
         <a href="portfolio.html" class="nav-link">Portfolio</a>
@@ -391,6 +420,7 @@
     <button type="button" class="lightbox-nav lightbox-next" aria-label="Next photo" onclick="navigateLightbox(1, event)">&#8250;</button>
   </div>
 
+  <script src="assets/js/script.js"></script>
   <script>
     const BATCH_SIZE = 24;
     let currentFilter = 'all';
