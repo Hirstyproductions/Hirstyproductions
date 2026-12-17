@@ -157,6 +157,17 @@
     .lightbox-prev { left: 16px; }
     .lightbox-next { right: 16px; }
 
+
+    .portfolio-header p { max-width: 760px; margin: 12px auto 0; line-height: 1.6; }
+    .portfolio-cta a { display: inline-block; margin-top: 18px; padding: 12px 26px; border: 2px solid var(--primary, #3cb371); color: white; text-decoration: none; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; font-size: 0.85rem; border-radius: 4px; }
+    .portfolio-cta a:hover, .portfolio-cta a:focus-visible { background: var(--primary, #3cb371); color: #0a0a0a; }
+    .masonry-item img { aspect-ratio: attr(width) / attr(height); background: #1a1a1a; }
+    .load-more-wrap { text-align: center; padding: 0 20px 56px; background: var(--dark); color: white; }
+    .load-more-btn { padding: 12px 30px; border: 2px solid white; background: transparent; color: white; font-family: 'Montserrat', sans-serif; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; cursor: pointer; border-radius: 4px; }
+    .load-more-btn:hover, .load-more-btn:focus-visible { background: white; color: var(--dark); }
+    .load-more-btn[hidden] { display: none; }
+    #photo-count { margin: 0 0 16px; color: #ddd; }
+    .close-lightbox, .lightbox-nav { border: 0; font-family: inherit; }
     @media (max-width: 900px) { .masonry-grid { column-count: 2; } }
     @media (max-width: 600px) { .masonry-grid { column-count: 1; } }
   </style>
@@ -169,223 +180,258 @@
       <div class="nav-links">
         <a href="index.html" class="nav-link">Home</a>
         <a href="portfolio.html" class="nav-link">Portfolio</a>
+        <a href="index.html#contact" class="nav-link">Get in Touch</a>
       </div>
     </div>
   </nav>
 
   <header class="portfolio-header">
     <h1>Photography</h1>
-    <p>Sports &amp; Event Captures</p>
+    <p>Sports &amp; event photography in Manchester, including 11-a-side, Fives and Seven7Seven matchday coverage.</p>
+    <p class="portfolio-cta"><a href="index.html#contact">Book photography</a></p>
   </header>
 
   <div class="filter-bar">
-    <button class="filter-btn active" data-filter="all" onclick="filterPhotos('all', this)">All</button>
-    <button class="filter-btn" data-filter="11aside" onclick="filterPhotos('11aside', this)">11-a-Side</button>
-    <button class="filter-btn" data-filter="fives" onclick="filterPhotos('fives', this)">Fives</button>
-    <button class="filter-btn" data-filter="seven7seven" onclick="filterPhotos('seven7seven', this)">Seven7Seven</button>
+    <button class="filter-btn active" data-filter="all" aria-pressed="true" onclick="filterPhotos('all', this)">All</button>
+    <button class="filter-btn" data-filter="11aside" aria-pressed="false" onclick="filterPhotos('11aside', this)">11-a-Side</button>
+    <button class="filter-btn" data-filter="fives" aria-pressed="false" onclick="filterPhotos('fives', this)">Fives</button>
+    <button class="filter-btn" data-filter="seven7seven" aria-pressed="false" onclick="filterPhotos('seven7seven', this)">Seven7Seven</button>
   </div>
 
   <div class="masonry-container">
     <div class="masonry-grid" id="grid">
-
-      <!-- 11-a-Side Photos -->
-      <div class="masonry-item" data-category="11aside" onclick="openLightbox(this)"><img src="assets/img/webphotos/11aside/11-a-side%20photo%201.webp" alt="11-a-Side Photo 1" loading="lazy"></div>
-      <div class="masonry-item" data-category="11aside" onclick="openLightbox(this)"><img src="assets/img/webphotos/11aside/11-a-side%20photo%202.webp" alt="11-a-Side Photo 2" loading="lazy"></div>
-      <div class="masonry-item" data-category="11aside" onclick="openLightbox(this)"><img src="assets/img/webphotos/11aside/11-a-side%20photo%203.webp" alt="11-a-Side Photo 3" loading="lazy"></div>
-      <div class="masonry-item" data-category="11aside" onclick="openLightbox(this)"><img src="assets/img/webphotos/11aside/11-a-side%20photo%204.webp" alt="11-a-Side Photo 4" loading="lazy"></div>
-      <div class="masonry-item" data-category="11aside" onclick="openLightbox(this)"><img src="assets/img/webphotos/11aside/11-a-side%20photo%205.webp" alt="11-a-Side Photo 5" loading="lazy"></div>
-      <div class="masonry-item" data-category="11aside" onclick="openLightbox(this)"><img src="assets/img/webphotos/11aside/11-a-side%20photo%206.webp" alt="11-a-Side Photo 6" loading="lazy"></div>
-      <div class="masonry-item" data-category="11aside" onclick="openLightbox(this)"><img src="assets/img/webphotos/11aside/11-a-side%20photo%207.webp" alt="11-a-Side Photo 7" loading="lazy"></div>
-      <div class="masonry-item" data-category="11aside" onclick="openLightbox(this)"><img src="assets/img/webphotos/11aside/11-a-side%20photo%208.webp" alt="11-a-Side Photo 8" loading="lazy"></div>
-      <div class="masonry-item" data-category="11aside" onclick="openLightbox(this)"><img src="assets/img/webphotos/11aside/11-a-side%20photo%209.webp" alt="11-a-Side Photo 9" loading="lazy"></div>
-      <div class="masonry-item" data-category="11aside" onclick="openLightbox(this)"><img src="assets/img/webphotos/11aside/11-a-side%20photo%2010.webp" alt="11-a-Side Photo 10" loading="lazy"></div>
-      <div class="masonry-item" data-category="11aside" onclick="openLightbox(this)"><img src="assets/img/webphotos/11aside/11-a-side%20photo%2011.webp" alt="11-a-Side Photo 11" loading="lazy"></div>
-      <div class="masonry-item" data-category="11aside" onclick="openLightbox(this)"><img src="assets/img/webphotos/11aside/11-a-side%20photo%2012.webp" alt="11-a-Side Photo 12" loading="lazy"></div>
-      <div class="masonry-item" data-category="11aside" onclick="openLightbox(this)"><img src="assets/img/webphotos/11aside/11-a-side%20photo%2013.webp" alt="11-a-Side Photo 13" loading="lazy"></div>
-      <div class="masonry-item" data-category="11aside" onclick="openLightbox(this)"><img src="assets/img/webphotos/11aside/11-a-side%20photo%2014.webp" alt="11-a-Side Photo 14" loading="lazy"></div>
-      <div class="masonry-item" data-category="11aside" onclick="openLightbox(this)"><img src="assets/img/webphotos/11aside/11-a-side%20photo%2015.webp" alt="11-a-Side Photo 15" loading="lazy"></div>
-      <div class="masonry-item" data-category="11aside" onclick="openLightbox(this)"><img src="assets/img/webphotos/11aside/11-a-side%20photo%2016.webp" alt="11-a-Side Photo 16" loading="lazy"></div>
-      <div class="masonry-item" data-category="11aside" onclick="openLightbox(this)"><img src="assets/img/webphotos/11aside/11-a-side%20photo%2017.webp" alt="11-a-Side Photo 17" loading="lazy"></div>
-      <div class="masonry-item" data-category="11aside" onclick="openLightbox(this)"><img src="assets/img/webphotos/11aside/11-a-side%20photo%2018.webp" alt="11-a-Side Photo 18" loading="lazy"></div>
-      <div class="masonry-item" data-category="11aside" onclick="openLightbox(this)"><img src="assets/img/webphotos/11aside/11-a-side%20photo%2019.webp" alt="11-a-Side Photo 19" loading="lazy"></div>
-      <div class="masonry-item" data-category="11aside" onclick="openLightbox(this)"><img src="assets/img/webphotos/11aside/11-a-side%20photo%2020.webp" alt="11-a-Side Photo 20" loading="lazy"></div>
-      <div class="masonry-item" data-category="11aside" onclick="openLightbox(this)"><img src="assets/img/webphotos/11aside/11-a-side%20photo%2021.webp" alt="11-a-Side Photo 21" loading="lazy"></div>
-      <div class="masonry-item" data-category="11aside" onclick="openLightbox(this)"><img src="assets/img/webphotos/11aside/11-a-side%20photo%2022.webp" alt="11-a-Side Photo 22" loading="lazy"></div>
-      <div class="masonry-item" data-category="11aside" onclick="openLightbox(this)"><img src="assets/img/webphotos/11aside/11-a-side%20photo%2023.webp" alt="11-a-Side Photo 23" loading="lazy"></div>
-      <div class="masonry-item" data-category="11aside" onclick="openLightbox(this)"><img src="assets/img/webphotos/11aside/11-a-side%20photo%2024.webp" alt="11-a-Side Photo 24" loading="lazy"></div>
-      <div class="masonry-item" data-category="11aside" onclick="openLightbox(this)"><img src="assets/img/webphotos/11aside/11-a-side%20photo%2025.webp" alt="11-a-Side Photo 25" loading="lazy"></div>
-      <div class="masonry-item" data-category="11aside" onclick="openLightbox(this)"><img src="assets/img/webphotos/11aside/11-a-side%20photo%2026.webp" alt="11-a-Side Photo 26" loading="lazy"></div>
-      <div class="masonry-item" data-category="11aside" onclick="openLightbox(this)"><img src="assets/img/webphotos/11aside/11-a-side%20photo%2027.webp" alt="11-a-Side Photo 27" loading="lazy"></div>
-      <div class="masonry-item" data-category="11aside" onclick="openLightbox(this)"><img src="assets/img/webphotos/11aside/11-a-side%20photo%2028.webp" alt="11-a-Side Photo 28" loading="lazy"></div>
-      <div class="masonry-item" data-category="11aside" onclick="openLightbox(this)"><img src="assets/img/webphotos/11aside/11-a-side%20photo%2029.webp" alt="11-a-Side Photo 29" loading="lazy"></div>
-      <div class="masonry-item" data-category="11aside" onclick="openLightbox(this)"><img src="assets/img/webphotos/11aside/11-a-side%20photo%2030.webp" alt="11-a-Side Photo 30" loading="lazy"></div>
-      <div class="masonry-item" data-category="11aside" onclick="openLightbox(this)"><img src="assets/img/webphotos/11aside/11-a-side%20photo%2031.webp" alt="11-a-Side Photo 31" loading="lazy"></div>
-      <div class="masonry-item" data-category="11aside" onclick="openLightbox(this)"><img src="assets/img/webphotos/11aside/11-a-side%20photo%2032.webp" alt="11-a-Side Photo 32" loading="lazy"></div>
-      <div class="masonry-item" data-category="11aside" onclick="openLightbox(this)"><img src="assets/img/webphotos/11aside/11-a-side%20photo%2033.webp" alt="11-a-Side Photo 33" loading="lazy"></div>
-      <div class="masonry-item" data-category="11aside" onclick="openLightbox(this)"><img src="assets/img/webphotos/11aside/11-a-side%20photo%2034.webp" alt="11-a-Side Photo 34" loading="lazy"></div>
-      <div class="masonry-item" data-category="11aside" onclick="openLightbox(this)"><img src="assets/img/webphotos/11aside/11-a-side%20photo%2035.webp" alt="11-a-Side Photo 35" loading="lazy"></div>
-      <div class="masonry-item" data-category="11aside" onclick="openLightbox(this)"><img src="assets/img/webphotos/11aside/11-a-side%20photo%2036.webp" alt="11-a-Side Photo 36" loading="lazy"></div>
-      <div class="masonry-item" data-category="11aside" onclick="openLightbox(this)"><img src="assets/img/webphotos/11aside/11-a-side%20photo%2037.webp" alt="11-a-Side Photo 37" loading="lazy"></div>
-      <div class="masonry-item" data-category="11aside" onclick="openLightbox(this)"><img src="assets/img/webphotos/11aside/11-a-side%20photo%2038.webp" alt="11-a-Side Photo 38" loading="lazy"></div>
-      <div class="masonry-item" data-category="11aside" onclick="openLightbox(this)"><img src="assets/img/webphotos/11aside/11-a-side%20photo%2039.webp" alt="11-a-Side Photo 39" loading="lazy"></div>
-      <div class="masonry-item" data-category="11aside" onclick="openLightbox(this)"><img src="assets/img/webphotos/11aside/11-a-side%20photo%2040.webp" alt="11-a-Side Photo 40" loading="lazy"></div>
-      <div class="masonry-item" data-category="11aside" onclick="openLightbox(this)"><img src="assets/img/webphotos/11aside/11-a-side%20photo%2041.webp" alt="11-a-Side Photo 41" loading="lazy"></div>
-      <div class="masonry-item" data-category="11aside" onclick="openLightbox(this)"><img src="assets/img/webphotos/11aside/11-a-side%20photo%2042.webp" alt="11-a-Side Photo 42" loading="lazy"></div>
-      <div class="masonry-item" data-category="11aside" onclick="openLightbox(this)"><img src="assets/img/webphotos/11aside/11-a-side%20photo%2043.webp" alt="11-a-Side Photo 43" loading="lazy"></div>
-      <div class="masonry-item" data-category="11aside" onclick="openLightbox(this)"><img src="assets/img/webphotos/11aside/11-a-side%20photo%2044.webp" alt="11-a-Side Photo 44" loading="lazy"></div>
-      <div class="masonry-item" data-category="11aside" onclick="openLightbox(this)"><img src="assets/img/webphotos/11aside/11-a-side%20photo%2045.webp" alt="11-a-Side Photo 45" loading="lazy"></div>
-      <div class="masonry-item" data-category="11aside" onclick="openLightbox(this)"><img src="assets/img/webphotos/11aside/11-a-side%20photo%2046.webp" alt="11-a-Side Photo 46" loading="lazy"></div>
-      <div class="masonry-item" data-category="11aside" onclick="openLightbox(this)"><img src="assets/img/webphotos/11aside/11-a-side%20photo%2047.webp" alt="11-a-Side Photo 47" loading="lazy"></div>
-
-      <!-- Fives Photos -->
-      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%201.webp" alt="Fives Photo 1" loading="lazy"></div>
-      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%202.webp" alt="Fives Photo 2" loading="lazy"></div>
-      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%203.webp" alt="Fives Photo 3" loading="lazy"></div>
-      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%204.webp" alt="Fives Photo 4" loading="lazy"></div>
-      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%205.webp" alt="Fives Photo 5" loading="lazy"></div>
-      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%206.webp" alt="Fives Photo 6" loading="lazy"></div>
-      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%207.webp" alt="Fives Photo 7" loading="lazy"></div>
-      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%208.webp" alt="Fives Photo 8" loading="lazy"></div>
-      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%209.webp" alt="Fives Photo 9" loading="lazy"></div>
-      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%2010.webp" alt="Fives Photo 10" loading="lazy"></div>
-      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%2011.webp" alt="Fives Photo 11" loading="lazy"></div>
-      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%2012.webp" alt="Fives Photo 12" loading="lazy"></div>
-      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%2013.webp" alt="Fives Photo 13" loading="lazy"></div>
-      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%2014.webp" alt="Fives Photo 14" loading="lazy"></div>
-      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%2015.webp" alt="Fives Photo 15" loading="lazy"></div>
-      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%2016.webp" alt="Fives Photo 16" loading="lazy"></div>
-      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%2017.webp" alt="Fives Photo 17" loading="lazy"></div>
-      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%2018.webp" alt="Fives Photo 18" loading="lazy"></div>
-      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%2019.webp" alt="Fives Photo 19" loading="lazy"></div>
-      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%2020.webp" alt="Fives Photo 20" loading="lazy"></div>
-      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%2021.webp" alt="Fives Photo 21" loading="lazy"></div>
-      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%2022.webp" alt="Fives Photo 22" loading="lazy"></div>
-      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%2023.webp" alt="Fives Photo 23" loading="lazy"></div>
-      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%2024.webp" alt="Fives Photo 24" loading="lazy"></div>
-      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%2025.webp" alt="Fives Photo 25" loading="lazy"></div>
-      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%2026.webp" alt="Fives Photo 26" loading="lazy"></div>
-      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%2027.webp" alt="Fives Photo 27" loading="lazy"></div>
-      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%2028.webp" alt="Fives Photo 28" loading="lazy"></div>
-      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%2029.webp" alt="Fives Photo 29" loading="lazy"></div>
-      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%2030.webp" alt="Fives Photo 30" loading="lazy"></div>
-      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%2031.webp" alt="Fives Photo 31" loading="lazy"></div>
-      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%2032.webp" alt="Fives Photo 32" loading="lazy"></div>
-      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%2033.webp" alt="Fives Photo 33" loading="lazy"></div>
-      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%2034.webp" alt="Fives Photo 34" loading="lazy"></div>
-      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%2035.webp" alt="Fives Photo 35" loading="lazy"></div>
-      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%2036.webp" alt="Fives Photo 36" loading="lazy"></div>
-      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%2037.webp" alt="Fives Photo 37" loading="lazy"></div>
-      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%2038.webp" alt="Fives Photo 38" loading="lazy"></div>
-      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%2039.webp" alt="Fives Photo 39" loading="lazy"></div>
-      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%2040.webp" alt="Fives Photo 40" loading="lazy"></div>
-      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%2041.webp" alt="Fives Photo 41" loading="lazy"></div>
-      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%2042.webp" alt="Fives Photo 42" loading="lazy"></div>
-      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%2043.webp" alt="Fives Photo 43" loading="lazy"></div>
-      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%2044.webp" alt="Fives Photo 44" loading="lazy"></div>
-      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%2045.webp" alt="Fives Photo 45" loading="lazy"></div>
-      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%2046.webp" alt="Fives Photo 46" loading="lazy"></div>
-      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%2047.webp" alt="Fives Photo 47" loading="lazy"></div>
-      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%2048.webp" alt="Fives Photo 48" loading="lazy"></div>
-      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%2049.webp" alt="Fives Photo 49" loading="lazy"></div>
-      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%2050.webp" alt="Fives Photo 50" loading="lazy"></div>
-      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%2051.webp" alt="Fives Photo 51" loading="lazy"></div>
-      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%2052.webp" alt="Fives Photo 52" loading="lazy"></div>
-      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%2053.webp" alt="Fives Photo 53" loading="lazy"></div>
-      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%2054.webp" alt="Fives Photo 54" loading="lazy"></div>
-      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%2055.webp" alt="Fives Photo 55" loading="lazy"></div>
-      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%2056.webp" alt="Fives Photo 56" loading="lazy"></div>
-      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%2057.webp" alt="Fives Photo 57" loading="lazy"></div>
-      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%2058.webp" alt="Fives Photo 58" loading="lazy"></div>
-      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%2059.webp" alt="Fives Photo 59" loading="lazy"></div>
-      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%2060.webp" alt="Fives Photo 60" loading="lazy"></div>
-      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%2061.webp" alt="Fives Photo 61" loading="lazy"></div>
-      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%2062.webp" alt="Fives Photo 62" loading="lazy"></div>
-      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%2063.webp" alt="Fives Photo 63" loading="lazy"></div>
-      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%2064.webp" alt="Fives Photo 64" loading="lazy"></div>
-      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%2065.webp" alt="Fives Photo 65" loading="lazy"></div>
-      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%2066.webp" alt="Fives Photo 66" loading="lazy"></div>
-      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%2067.webp" alt="Fives Photo 67" loading="lazy"></div>
-      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%2068.webp" alt="Fives Photo 68" loading="lazy"></div>
-      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%2069.webp" alt="Fives Photo 69" loading="lazy"></div>
-      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%2070.webp" alt="Fives Photo 70" loading="lazy"></div>
-
-      <!-- Seven7Seven Photos (shuffled order) -->
-      <div class="masonry-item" data-category="seven7seven" onclick="openLightbox(this)"><img src="assets/img/webphotos/Seven7Seven/777%2046.webp" alt="Seven7Seven Photo 46" loading="lazy"></div>
-      <div class="masonry-item" data-category="seven7seven" onclick="openLightbox(this)"><img src="assets/img/webphotos/Seven7Seven/777%2032.webp" alt="Seven7Seven Photo 32" loading="lazy"></div>
-      <div class="masonry-item" data-category="seven7seven" onclick="openLightbox(this)"><img src="assets/img/webphotos/Seven7Seven/777%2026.webp" alt="Seven7Seven Photo 26" loading="lazy"></div>
-      <div class="masonry-item" data-category="seven7seven" onclick="openLightbox(this)"><img src="assets/img/webphotos/Seven7Seven/777%2057.webp" alt="Seven7Seven Photo 57" loading="lazy"></div>
-      <div class="masonry-item" data-category="seven7seven" onclick="openLightbox(this)"><img src="assets/img/webphotos/Seven7Seven/777%2033.webp" alt="Seven7Seven Photo 33" loading="lazy"></div>
-      <div class="masonry-item" data-category="seven7seven" onclick="openLightbox(this)"><img src="assets/img/webphotos/Seven7Seven/777%2019.webp" alt="Seven7Seven Photo 19" loading="lazy"></div>
-      <div class="masonry-item" data-category="seven7seven" onclick="openLightbox(this)"><img src="assets/img/webphotos/Seven7Seven/777%202.webp" alt="Seven7Seven Photo 2" loading="lazy"></div>
-      <div class="masonry-item" data-category="seven7seven" onclick="openLightbox(this)"><img src="assets/img/webphotos/Seven7Seven/777%2011.webp" alt="Seven7Seven Photo 11" loading="lazy"></div>
-      <div class="masonry-item" data-category="seven7seven" onclick="openLightbox(this)"><img src="assets/img/webphotos/Seven7Seven/777%2020.webp" alt="Seven7Seven Photo 20" loading="lazy"></div>
-      <div class="masonry-item" data-category="seven7seven" onclick="openLightbox(this)"><img src="assets/img/webphotos/Seven7Seven/777%2042.webp" alt="Seven7Seven Photo 42" loading="lazy"></div>
-      <div class="masonry-item" data-category="seven7seven" onclick="openLightbox(this)"><img src="assets/img/webphotos/Seven7Seven/777%205.webp" alt="Seven7Seven Photo 5" loading="lazy"></div>
-      <div class="masonry-item" data-category="seven7seven" onclick="openLightbox(this)"><img src="assets/img/webphotos/Seven7Seven/777%2010.webp" alt="Seven7Seven Photo 10" loading="lazy"></div>
-      <div class="masonry-item" data-category="seven7seven" onclick="openLightbox(this)"><img src="assets/img/webphotos/Seven7Seven/777%2027.webp" alt="Seven7Seven Photo 27" loading="lazy"></div>
-      <div class="masonry-item" data-category="seven7seven" onclick="openLightbox(this)"><img src="assets/img/webphotos/Seven7Seven/777%204.webp" alt="Seven7Seven Photo 4" loading="lazy"></div>
-      <div class="masonry-item" data-category="seven7seven" onclick="openLightbox(this)"><img src="assets/img/webphotos/Seven7Seven/777%2056.webp" alt="Seven7Seven Photo 56" loading="lazy"></div>
-      <div class="masonry-item" data-category="seven7seven" onclick="openLightbox(this)"><img src="assets/img/webphotos/Seven7Seven/777%2047.webp" alt="Seven7Seven Photo 47" loading="lazy"></div>
-      <div class="masonry-item" data-category="seven7seven" onclick="openLightbox(this)"><img src="assets/img/webphotos/Seven7Seven/777%208.webp" alt="Seven7Seven Photo 8" loading="lazy"></div>
-      <div class="masonry-item" data-category="seven7seven" onclick="openLightbox(this)"><img src="assets/img/webphotos/Seven7Seven/777%2018.webp" alt="Seven7Seven Photo 18" loading="lazy"></div>
-      <div class="masonry-item" data-category="seven7seven" onclick="openLightbox(this)"><img src="assets/img/webphotos/Seven7Seven/777%2035.webp" alt="Seven7Seven Photo 35" loading="lazy"></div>
-      <div class="masonry-item" data-category="seven7seven" onclick="openLightbox(this)"><img src="assets/img/webphotos/Seven7Seven/777%2054.webp" alt="Seven7Seven Photo 54" loading="lazy"></div>
-      <div class="masonry-item" data-category="seven7seven" onclick="openLightbox(this)"><img src="assets/img/webphotos/Seven7Seven/777%2016.webp" alt="Seven7Seven Photo 16" loading="lazy"></div>
-      <div class="masonry-item" data-category="seven7seven" onclick="openLightbox(this)"><img src="assets/img/webphotos/Seven7Seven/777%2049.webp" alt="Seven7Seven Photo 49" loading="lazy"></div>
-      <div class="masonry-item" data-category="seven7seven" onclick="openLightbox(this)"><img src="assets/img/webphotos/Seven7Seven/777%2058.webp" alt="Seven7Seven Photo 58" loading="lazy"></div>
-      <div class="masonry-item" data-category="seven7seven" onclick="openLightbox(this)"><img src="assets/img/webphotos/Seven7Seven/777%2036.webp" alt="Seven7Seven Photo 36" loading="lazy"></div>
-      <div class="masonry-item" data-category="seven7seven" onclick="openLightbox(this)"><img src="assets/img/webphotos/Seven7Seven/777%2022.webp" alt="Seven7Seven Photo 22" loading="lazy"></div>
-      <div class="masonry-item" data-category="seven7seven" onclick="openLightbox(this)"><img src="assets/img/webphotos/Seven7Seven/777%2043.webp" alt="Seven7Seven Photo 43" loading="lazy"></div>
-      <div class="masonry-item" data-category="seven7seven" onclick="openLightbox(this)"><img src="assets/img/webphotos/Seven7Seven/777%2030.webp" alt="Seven7Seven Photo 30" loading="lazy"></div>
-      <div class="masonry-item" data-category="seven7seven" onclick="openLightbox(this)"><img src="assets/img/webphotos/Seven7Seven/777%209.webp" alt="Seven7Seven Photo 9" loading="lazy"></div>
-      <div class="masonry-item" data-category="seven7seven" onclick="openLightbox(this)"><img src="assets/img/webphotos/Seven7Seven/777%2045.webp" alt="Seven7Seven Photo 45" loading="lazy"></div>
-      <div class="masonry-item" data-category="seven7seven" onclick="openLightbox(this)"><img src="assets/img/webphotos/Seven7Seven/777%2053.webp" alt="Seven7Seven Photo 53" loading="lazy"></div>
-      <div class="masonry-item" data-category="seven7seven" onclick="openLightbox(this)"><img src="assets/img/webphotos/Seven7Seven/777%203.webp" alt="Seven7Seven Photo 3" loading="lazy"></div>
-      <div class="masonry-item" data-category="seven7seven" onclick="openLightbox(this)"><img src="assets/img/webphotos/Seven7Seven/777%2038.webp" alt="Seven7Seven Photo 38" loading="lazy"></div>
-      <div class="masonry-item" data-category="seven7seven" onclick="openLightbox(this)"><img src="assets/img/webphotos/Seven7Seven/777%2014.webp" alt="Seven7Seven Photo 14" loading="lazy"></div>
-      <div class="masonry-item" data-category="seven7seven" onclick="openLightbox(this)"><img src="assets/img/webphotos/Seven7Seven/777%2017.webp" alt="Seven7Seven Photo 17" loading="lazy"></div>
-      <div class="masonry-item" data-category="seven7seven" onclick="openLightbox(this)"><img src="assets/img/webphotos/Seven7Seven/777%2034.webp" alt="Seven7Seven Photo 34" loading="lazy"></div>
-      <div class="masonry-item" data-category="seven7seven" onclick="openLightbox(this)"><img src="assets/img/webphotos/Seven7Seven/777%2023.webp" alt="Seven7Seven Photo 23" loading="lazy"></div>
-      <div class="masonry-item" data-category="seven7seven" onclick="openLightbox(this)"><img src="assets/img/webphotos/Seven7Seven/777%2044.webp" alt="Seven7Seven Photo 44" loading="lazy"></div>
-      <div class="masonry-item" data-category="seven7seven" onclick="openLightbox(this)"><img src="assets/img/webphotos/Seven7Seven/777%2015.webp" alt="Seven7Seven Photo 15" loading="lazy"></div>
-      <div class="masonry-item" data-category="seven7seven" onclick="openLightbox(this)"><img src="assets/img/webphotos/Seven7Seven/777%2040.webp" alt="Seven7Seven Photo 40" loading="lazy"></div>
-      <div class="masonry-item" data-category="seven7seven" onclick="openLightbox(this)"><img src="assets/img/webphotos/Seven7Seven/777%2037.webp" alt="Seven7Seven Photo 37" loading="lazy"></div>
-      <div class="masonry-item" data-category="seven7seven" onclick="openLightbox(this)"><img src="assets/img/webphotos/Seven7Seven/777%2050.webp" alt="Seven7Seven Photo 50" loading="lazy"></div>
-      <div class="masonry-item" data-category="seven7seven" onclick="openLightbox(this)"><img src="assets/img/webphotos/Seven7Seven/777%2055.webp" alt="Seven7Seven Photo 55" loading="lazy"></div>
-      <div class="masonry-item" data-category="seven7seven" onclick="openLightbox(this)"><img src="assets/img/webphotos/Seven7Seven/777%2051.webp" alt="Seven7Seven Photo 51" loading="lazy"></div>
-      <div class="masonry-item" data-category="seven7seven" onclick="openLightbox(this)"><img src="assets/img/webphotos/Seven7Seven/777%2024.webp" alt="Seven7Seven Photo 24" loading="lazy"></div>
-      <div class="masonry-item" data-category="seven7seven" onclick="openLightbox(this)"><img src="assets/img/webphotos/Seven7Seven/777%2039.webp" alt="Seven7Seven Photo 39" loading="lazy"></div>
-      <div class="masonry-item" data-category="seven7seven" onclick="openLightbox(this)"><img src="assets/img/webphotos/Seven7Seven/777%2031.webp" alt="Seven7Seven Photo 31" loading="lazy"></div>
-      <div class="masonry-item" data-category="seven7seven" onclick="openLightbox(this)"><img src="assets/img/webphotos/Seven7Seven/777%2028.webp" alt="Seven7Seven Photo 28" loading="lazy"></div>
-      <div class="masonry-item" data-category="seven7seven" onclick="openLightbox(this)"><img src="assets/img/webphotos/Seven7Seven/777%2048.webp" alt="Seven7Seven Photo 48" loading="lazy"></div>
-      <div class="masonry-item" data-category="seven7seven" onclick="openLightbox(this)"><img src="assets/img/webphotos/Seven7Seven/777%2013.webp" alt="Seven7Seven Photo 13" loading="lazy"></div>
-      <div class="masonry-item" data-category="seven7seven" onclick="openLightbox(this)"><img src="assets/img/webphotos/Seven7Seven/777%2041.webp" alt="Seven7Seven Photo 41" loading="lazy"></div>
-      <div class="masonry-item" data-category="seven7seven" onclick="openLightbox(this)"><img src="assets/img/webphotos/Seven7Seven/777%2025.webp" alt="Seven7Seven Photo 25" loading="lazy"></div>
-      <div class="masonry-item" data-category="seven7seven" onclick="openLightbox(this)"><img src="assets/img/webphotos/Seven7Seven/777%2029.webp" alt="Seven7Seven Photo 29" loading="lazy"></div>
-      <div class="masonry-item" data-category="seven7seven" onclick="openLightbox(this)"><img src="assets/img/webphotos/Seven7Seven/777%207.webp" alt="Seven7Seven Photo 7" loading="lazy"></div>
-      <div class="masonry-item" data-category="seven7seven" onclick="openLightbox(this)"><img src="assets/img/webphotos/Seven7Seven/777%2052.webp" alt="Seven7Seven Photo 52" loading="lazy"></div>
-      <div class="masonry-item" data-category="seven7seven" onclick="openLightbox(this)"><img src="assets/img/webphotos/Seven7Seven/777%2021.webp" alt="Seven7Seven Photo 21" loading="lazy"></div>
-      <div class="masonry-item" data-category="seven7seven" onclick="openLightbox(this)"><img src="assets/img/webphotos/Seven7Seven/777%206.webp" alt="Seven7Seven Photo 6" loading="lazy"></div>
-      <div class="masonry-item" data-category="seven7seven" onclick="openLightbox(this)"><img src="assets/img/webphotos/Seven7Seven/777%2012.webp" alt="Seven7Seven Photo 12" loading="lazy"></div>
-      <div class="masonry-item" data-category="seven7seven" onclick="openLightbox(this)"><img src="assets/img/webphotos/Seven7Seven/777%201.webp" alt="Seven7Seven Photo 1" loading="lazy"></div>
-
+      <div class="masonry-item" data-category="11aside" onclick="openLightbox(this)"><img src="assets/img/webphotos/11aside/11-a-side%20photo%201.webp" alt="11-a-side football match action photographed by Hirsty Productions (1)" width="1200" height="800" loading="eager" decoding="async" fetchpriority="high"></div>
+      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%201.webp" alt="Fives 5-a-side football match action photographed by Hirsty Productions (1)" width="900" height="1600" loading="eager" decoding="async" fetchpriority="high"></div>
+      <div class="masonry-item" data-category="seven7seven" onclick="openLightbox(this)"><img src="assets/img/webphotos/Seven7Seven/777%2046.webp" alt="Seven7Seven FC match action photographed by Hirsty Productions (46)" width="900" height="1600" loading="eager" decoding="async" fetchpriority="high"></div>
+      <div class="masonry-item" data-category="11aside" onclick="openLightbox(this)"><img src="assets/img/webphotos/11aside/11-a-side%20photo%202.webp" alt="11-a-side football match action photographed by Hirsty Productions (2)" width="1200" height="800" loading="eager" decoding="async"></div>
+      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%202.webp" alt="Fives 5-a-side football match action photographed by Hirsty Productions (2)" width="900" height="1600" loading="eager" decoding="async"></div>
+      <div class="masonry-item" data-category="seven7seven" onclick="openLightbox(this)"><img src="assets/img/webphotos/Seven7Seven/777%2032.webp" alt="Seven7Seven FC match action photographed by Hirsty Productions (32)" width="900" height="1600" loading="eager" decoding="async"></div>
+      <div class="masonry-item" data-category="11aside" onclick="openLightbox(this)"><img src="assets/img/webphotos/11aside/11-a-side%20photo%203.webp" alt="11-a-side football match action photographed by Hirsty Productions (3)" width="1200" height="800" loading="lazy" decoding="async"></div>
+      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%203.webp" alt="Fives 5-a-side football match action photographed by Hirsty Productions (3)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item" data-category="seven7seven" onclick="openLightbox(this)"><img src="assets/img/webphotos/Seven7Seven/777%2026.webp" alt="Seven7Seven FC match action photographed by Hirsty Productions (26)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item" data-category="11aside" onclick="openLightbox(this)"><img src="assets/img/webphotos/11aside/11-a-side%20photo%204.webp" alt="11-a-side football match action photographed by Hirsty Productions (4)" width="1200" height="800" loading="lazy" decoding="async"></div>
+      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%204.webp" alt="Fives 5-a-side football match action photographed by Hirsty Productions (4)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item" data-category="seven7seven" onclick="openLightbox(this)"><img src="assets/img/webphotos/Seven7Seven/777%2057.webp" alt="Seven7Seven FC match action photographed by Hirsty Productions (57)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item" data-category="11aside" onclick="openLightbox(this)"><img src="assets/img/webphotos/11aside/11-a-side%20photo%205.webp" alt="11-a-side football match action photographed by Hirsty Productions (5)" width="1200" height="800" loading="lazy" decoding="async"></div>
+      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%205.webp" alt="Fives 5-a-side football match action photographed by Hirsty Productions (5)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item" data-category="seven7seven" onclick="openLightbox(this)"><img src="assets/img/webphotos/Seven7Seven/777%2033.webp" alt="Seven7Seven FC match action photographed by Hirsty Productions (33)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item" data-category="11aside" onclick="openLightbox(this)"><img src="assets/img/webphotos/11aside/11-a-side%20photo%206.webp" alt="11-a-side football match action photographed by Hirsty Productions (6)" width="1200" height="800" loading="lazy" decoding="async"></div>
+      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%206.webp" alt="Fives 5-a-side football match action photographed by Hirsty Productions (6)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item" data-category="seven7seven" onclick="openLightbox(this)"><img src="assets/img/webphotos/Seven7Seven/777%2019.webp" alt="Seven7Seven FC match action photographed by Hirsty Productions (19)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item" data-category="11aside" onclick="openLightbox(this)"><img src="assets/img/webphotos/11aside/11-a-side%20photo%207.webp" alt="11-a-side football match action photographed by Hirsty Productions (7)" width="1200" height="800" loading="lazy" decoding="async"></div>
+      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%207.webp" alt="Fives 5-a-side football match action photographed by Hirsty Productions (7)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item" data-category="seven7seven" onclick="openLightbox(this)"><img src="assets/img/webphotos/Seven7Seven/777%202.webp" alt="Seven7Seven FC match action photographed by Hirsty Productions (2)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item" data-category="11aside" onclick="openLightbox(this)"><img src="assets/img/webphotos/11aside/11-a-side%20photo%208.webp" alt="11-a-side football match action photographed by Hirsty Productions (8)" width="1200" height="800" loading="lazy" decoding="async"></div>
+      <div class="masonry-item" data-category="fives" onclick="openLightbox(this)"><img src="assets/img/webphotos/Fives/Fives%20Photo%208.webp" alt="Fives 5-a-side football match action photographed by Hirsty Productions (8)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item" data-category="seven7seven" onclick="openLightbox(this)"><img src="assets/img/webphotos/Seven7Seven/777%2011.webp" alt="Seven7Seven FC match action photographed by Hirsty Productions (11)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="11aside" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/11aside/11-a-side%20photo%209.webp" alt="11-a-side football match action photographed by Hirsty Productions (9)" width="1200" height="800" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="fives" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Fives/Fives%20Photo%209.webp" alt="Fives 5-a-side football match action photographed by Hirsty Productions (9)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="seven7seven" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Seven7Seven/777%2020.webp" alt="Seven7Seven FC match action photographed by Hirsty Productions (20)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="11aside" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/11aside/11-a-side%20photo%2010.webp" alt="11-a-side football match action photographed by Hirsty Productions (10)" width="1200" height="800" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="fives" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Fives/Fives%20Photo%2010.webp" alt="Fives 5-a-side football match action photographed by Hirsty Productions (10)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="seven7seven" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Seven7Seven/777%2042.webp" alt="Seven7Seven FC match action photographed by Hirsty Productions (42)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="11aside" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/11aside/11-a-side%20photo%2011.webp" alt="11-a-side football match action photographed by Hirsty Productions (11)" width="1200" height="800" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="fives" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Fives/Fives%20Photo%2011.webp" alt="Fives 5-a-side football match action photographed by Hirsty Productions (11)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="seven7seven" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Seven7Seven/777%205.webp" alt="Seven7Seven FC match action photographed by Hirsty Productions (5)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="11aside" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/11aside/11-a-side%20photo%2012.webp" alt="11-a-side football match action photographed by Hirsty Productions (12)" width="1200" height="800" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="fives" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Fives/Fives%20Photo%2012.webp" alt="Fives 5-a-side football match action photographed by Hirsty Productions (12)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="seven7seven" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Seven7Seven/777%2010.webp" alt="Seven7Seven FC match action photographed by Hirsty Productions (10)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="11aside" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/11aside/11-a-side%20photo%2013.webp" alt="11-a-side football match action photographed by Hirsty Productions (13)" width="1200" height="800" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="fives" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Fives/Fives%20Photo%2013.webp" alt="Fives 5-a-side football match action photographed by Hirsty Productions (13)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="seven7seven" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Seven7Seven/777%2027.webp" alt="Seven7Seven FC match action photographed by Hirsty Productions (27)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="11aside" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/11aside/11-a-side%20photo%2014.webp" alt="11-a-side football match action photographed by Hirsty Productions (14)" width="1200" height="800" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="fives" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Fives/Fives%20Photo%2014.webp" alt="Fives 5-a-side football match action photographed by Hirsty Productions (14)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="seven7seven" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Seven7Seven/777%204.webp" alt="Seven7Seven FC match action photographed by Hirsty Productions (4)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="11aside" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/11aside/11-a-side%20photo%2015.webp" alt="11-a-side football match action photographed by Hirsty Productions (15)" width="1200" height="800" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="fives" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Fives/Fives%20Photo%2015.webp" alt="Fives 5-a-side football match action photographed by Hirsty Productions (15)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="seven7seven" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Seven7Seven/777%2056.webp" alt="Seven7Seven FC match action photographed by Hirsty Productions (56)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="11aside" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/11aside/11-a-side%20photo%2016.webp" alt="11-a-side football match action photographed by Hirsty Productions (16)" width="1200" height="800" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="fives" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Fives/Fives%20Photo%2016.webp" alt="Fives 5-a-side football match action photographed by Hirsty Productions (16)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="seven7seven" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Seven7Seven/777%2047.webp" alt="Seven7Seven FC match action photographed by Hirsty Productions (47)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="11aside" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/11aside/11-a-side%20photo%2017.webp" alt="11-a-side football match action photographed by Hirsty Productions (17)" width="1200" height="800" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="fives" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Fives/Fives%20Photo%2017.webp" alt="Fives 5-a-side football match action photographed by Hirsty Productions (17)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="seven7seven" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Seven7Seven/777%208.webp" alt="Seven7Seven FC match action photographed by Hirsty Productions (8)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="11aside" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/11aside/11-a-side%20photo%2018.webp" alt="11-a-side football match action photographed by Hirsty Productions (18)" width="1200" height="800" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="fives" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Fives/Fives%20Photo%2018.webp" alt="Fives 5-a-side football match action photographed by Hirsty Productions (18)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="seven7seven" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Seven7Seven/777%2018.webp" alt="Seven7Seven FC match action photographed by Hirsty Productions (18)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="11aside" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/11aside/11-a-side%20photo%2019.webp" alt="11-a-side football match action photographed by Hirsty Productions (19)" width="1200" height="800" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="fives" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Fives/Fives%20Photo%2019.webp" alt="Fives 5-a-side football match action photographed by Hirsty Productions (19)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="seven7seven" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Seven7Seven/777%2035.webp" alt="Seven7Seven FC match action photographed by Hirsty Productions (35)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="11aside" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/11aside/11-a-side%20photo%2020.webp" alt="11-a-side football match action photographed by Hirsty Productions (20)" width="1200" height="800" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="fives" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Fives/Fives%20Photo%2020.webp" alt="Fives 5-a-side football match action photographed by Hirsty Productions (20)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="seven7seven" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Seven7Seven/777%2054.webp" alt="Seven7Seven FC match action photographed by Hirsty Productions (54)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="11aside" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/11aside/11-a-side%20photo%2021.webp" alt="11-a-side football match action photographed by Hirsty Productions (21)" width="1200" height="800" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="fives" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Fives/Fives%20Photo%2021.webp" alt="Fives 5-a-side football match action photographed by Hirsty Productions (21)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="seven7seven" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Seven7Seven/777%2016.webp" alt="Seven7Seven FC match action photographed by Hirsty Productions (16)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="11aside" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/11aside/11-a-side%20photo%2022.webp" alt="11-a-side football match action photographed by Hirsty Productions (22)" width="1200" height="800" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="fives" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Fives/Fives%20Photo%2022.webp" alt="Fives 5-a-side football match action photographed by Hirsty Productions (22)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="seven7seven" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Seven7Seven/777%2049.webp" alt="Seven7Seven FC match action photographed by Hirsty Productions (49)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="11aside" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/11aside/11-a-side%20photo%2023.webp" alt="11-a-side football match action photographed by Hirsty Productions (23)" width="1200" height="800" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="fives" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Fives/Fives%20Photo%2023.webp" alt="Fives 5-a-side football match action photographed by Hirsty Productions (23)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="seven7seven" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Seven7Seven/777%2058.webp" alt="Seven7Seven FC match action photographed by Hirsty Productions (58)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="11aside" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/11aside/11-a-side%20photo%2024.webp" alt="11-a-side football match action photographed by Hirsty Productions (24)" width="1200" height="800" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="fives" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Fives/Fives%20Photo%2024.webp" alt="Fives 5-a-side football match action photographed by Hirsty Productions (24)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="seven7seven" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Seven7Seven/777%2036.webp" alt="Seven7Seven FC match action photographed by Hirsty Productions (36)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="11aside" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/11aside/11-a-side%20photo%2025.webp" alt="11-a-side football match action photographed by Hirsty Productions (25)" width="1200" height="800" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="fives" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Fives/Fives%20Photo%2025.webp" alt="Fives 5-a-side football match action photographed by Hirsty Productions (25)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="seven7seven" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Seven7Seven/777%2022.webp" alt="Seven7Seven FC match action photographed by Hirsty Productions (22)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="11aside" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/11aside/11-a-side%20photo%2026.webp" alt="11-a-side football match action photographed by Hirsty Productions (26)" width="1200" height="800" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="fives" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Fives/Fives%20Photo%2026.webp" alt="Fives 5-a-side football match action photographed by Hirsty Productions (26)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="seven7seven" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Seven7Seven/777%2043.webp" alt="Seven7Seven FC match action photographed by Hirsty Productions (43)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="11aside" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/11aside/11-a-side%20photo%2027.webp" alt="11-a-side football match action photographed by Hirsty Productions (27)" width="1200" height="800" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="fives" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Fives/Fives%20Photo%2027.webp" alt="Fives 5-a-side football match action photographed by Hirsty Productions (27)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="seven7seven" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Seven7Seven/777%2030.webp" alt="Seven7Seven FC match action photographed by Hirsty Productions (30)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="11aside" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/11aside/11-a-side%20photo%2028.webp" alt="11-a-side football match action photographed by Hirsty Productions (28)" width="1200" height="800" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="fives" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Fives/Fives%20Photo%2028.webp" alt="Fives 5-a-side football match action photographed by Hirsty Productions (28)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="seven7seven" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Seven7Seven/777%209.webp" alt="Seven7Seven FC match action photographed by Hirsty Productions (9)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="11aside" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/11aside/11-a-side%20photo%2029.webp" alt="11-a-side football match action photographed by Hirsty Productions (29)" width="1200" height="800" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="fives" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Fives/Fives%20Photo%2029.webp" alt="Fives 5-a-side football match action photographed by Hirsty Productions (29)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="seven7seven" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Seven7Seven/777%2045.webp" alt="Seven7Seven FC match action photographed by Hirsty Productions (45)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="11aside" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/11aside/11-a-side%20photo%2030.webp" alt="11-a-side football match action photographed by Hirsty Productions (30)" width="1200" height="800" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="fives" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Fives/Fives%20Photo%2030.webp" alt="Fives 5-a-side football match action photographed by Hirsty Productions (30)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="seven7seven" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Seven7Seven/777%2053.webp" alt="Seven7Seven FC match action photographed by Hirsty Productions (53)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="11aside" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/11aside/11-a-side%20photo%2031.webp" alt="11-a-side football match action photographed by Hirsty Productions (31)" width="1200" height="800" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="fives" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Fives/Fives%20Photo%2031.webp" alt="Fives 5-a-side football match action photographed by Hirsty Productions (31)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="seven7seven" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Seven7Seven/777%203.webp" alt="Seven7Seven FC match action photographed by Hirsty Productions (3)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="11aside" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/11aside/11-a-side%20photo%2032.webp" alt="11-a-side football match action photographed by Hirsty Productions (32)" width="1200" height="800" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="fives" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Fives/Fives%20Photo%2032.webp" alt="Fives 5-a-side football match action photographed by Hirsty Productions (32)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="seven7seven" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Seven7Seven/777%2038.webp" alt="Seven7Seven FC match action photographed by Hirsty Productions (38)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="11aside" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/11aside/11-a-side%20photo%2033.webp" alt="11-a-side football match action photographed by Hirsty Productions (33)" width="1200" height="800" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="fives" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Fives/Fives%20Photo%2033.webp" alt="Fives 5-a-side football match action photographed by Hirsty Productions (33)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="seven7seven" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Seven7Seven/777%2014.webp" alt="Seven7Seven FC match action photographed by Hirsty Productions (14)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="11aside" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/11aside/11-a-side%20photo%2034.webp" alt="11-a-side football match action photographed by Hirsty Productions (34)" width="1200" height="800" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="fives" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Fives/Fives%20Photo%2034.webp" alt="Fives 5-a-side football match action photographed by Hirsty Productions (34)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="seven7seven" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Seven7Seven/777%2017.webp" alt="Seven7Seven FC match action photographed by Hirsty Productions (17)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="11aside" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/11aside/11-a-side%20photo%2035.webp" alt="11-a-side football match action photographed by Hirsty Productions (35)" width="1200" height="800" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="fives" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Fives/Fives%20Photo%2035.webp" alt="Fives 5-a-side football match action photographed by Hirsty Productions (35)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="seven7seven" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Seven7Seven/777%2034.webp" alt="Seven7Seven FC match action photographed by Hirsty Productions (34)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="11aside" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/11aside/11-a-side%20photo%2036.webp" alt="11-a-side football match action photographed by Hirsty Productions (36)" width="1200" height="800" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="fives" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Fives/Fives%20Photo%2036.webp" alt="Fives 5-a-side football match action photographed by Hirsty Productions (36)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="seven7seven" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Seven7Seven/777%2023.webp" alt="Seven7Seven FC match action photographed by Hirsty Productions (23)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="11aside" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/11aside/11-a-side%20photo%2037.webp" alt="11-a-side football match action photographed by Hirsty Productions (37)" width="1200" height="800" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="fives" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Fives/Fives%20Photo%2037.webp" alt="Fives 5-a-side football match action photographed by Hirsty Productions (37)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="seven7seven" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Seven7Seven/777%2044.webp" alt="Seven7Seven FC match action photographed by Hirsty Productions (44)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="11aside" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/11aside/11-a-side%20photo%2038.webp" alt="11-a-side football match action photographed by Hirsty Productions (38)" width="1200" height="800" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="fives" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Fives/Fives%20Photo%2038.webp" alt="Fives 5-a-side football match action photographed by Hirsty Productions (38)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="seven7seven" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Seven7Seven/777%2015.webp" alt="Seven7Seven FC match action photographed by Hirsty Productions (15)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="11aside" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/11aside/11-a-side%20photo%2039.webp" alt="11-a-side football match action photographed by Hirsty Productions (39)" width="1200" height="800" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="fives" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Fives/Fives%20Photo%2039.webp" alt="Fives 5-a-side football match action photographed by Hirsty Productions (39)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="seven7seven" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Seven7Seven/777%2040.webp" alt="Seven7Seven FC match action photographed by Hirsty Productions (40)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="11aside" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/11aside/11-a-side%20photo%2040.webp" alt="11-a-side football match action photographed by Hirsty Productions (40)" width="1200" height="800" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="fives" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Fives/Fives%20Photo%2040.webp" alt="Fives 5-a-side football match action photographed by Hirsty Productions (40)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="seven7seven" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Seven7Seven/777%2037.webp" alt="Seven7Seven FC match action photographed by Hirsty Productions (37)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="11aside" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/11aside/11-a-side%20photo%2041.webp" alt="11-a-side football match action photographed by Hirsty Productions (41)" width="1200" height="800" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="fives" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Fives/Fives%20Photo%2041.webp" alt="Fives 5-a-side football match action photographed by Hirsty Productions (41)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="seven7seven" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Seven7Seven/777%2050.webp" alt="Seven7Seven FC match action photographed by Hirsty Productions (50)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="11aside" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/11aside/11-a-side%20photo%2042.webp" alt="11-a-side football match action photographed by Hirsty Productions (42)" width="1200" height="800" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="fives" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Fives/Fives%20Photo%2042.webp" alt="Fives 5-a-side football match action photographed by Hirsty Productions (42)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="seven7seven" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Seven7Seven/777%2055.webp" alt="Seven7Seven FC match action photographed by Hirsty Productions (55)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="11aside" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/11aside/11-a-side%20photo%2043.webp" alt="11-a-side football match action photographed by Hirsty Productions (43)" width="1200" height="800" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="fives" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Fives/Fives%20Photo%2043.webp" alt="Fives 5-a-side football match action photographed by Hirsty Productions (43)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="seven7seven" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Seven7Seven/777%2051.webp" alt="Seven7Seven FC match action photographed by Hirsty Productions (51)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="11aside" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/11aside/11-a-side%20photo%2044.webp" alt="11-a-side football match action photographed by Hirsty Productions (44)" width="1200" height="800" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="fives" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Fives/Fives%20Photo%2044.webp" alt="Fives 5-a-side football match action photographed by Hirsty Productions (44)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="seven7seven" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Seven7Seven/777%2024.webp" alt="Seven7Seven FC match action photographed by Hirsty Productions (24)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="11aside" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/11aside/11-a-side%20photo%2045.webp" alt="11-a-side football match action photographed by Hirsty Productions (45)" width="1200" height="800" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="fives" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Fives/Fives%20Photo%2045.webp" alt="Fives 5-a-side football match action photographed by Hirsty Productions (45)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="seven7seven" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Seven7Seven/777%2039.webp" alt="Seven7Seven FC match action photographed by Hirsty Productions (39)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="11aside" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/11aside/11-a-side%20photo%2046.webp" alt="11-a-side football match action photographed by Hirsty Productions (46)" width="1200" height="800" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="fives" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Fives/Fives%20Photo%2046.webp" alt="Fives 5-a-side football match action photographed by Hirsty Productions (46)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="seven7seven" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Seven7Seven/777%2031.webp" alt="Seven7Seven FC match action photographed by Hirsty Productions (31)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="11aside" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/11aside/11-a-side%20photo%2047.webp" alt="11-a-side football match action photographed by Hirsty Productions (47)" width="1200" height="800" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="fives" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Fives/Fives%20Photo%2047.webp" alt="Fives 5-a-side football match action photographed by Hirsty Productions (47)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="seven7seven" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Seven7Seven/777%2028.webp" alt="Seven7Seven FC match action photographed by Hirsty Productions (28)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="fives" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Fives/Fives%20Photo%2048.webp" alt="Fives 5-a-side football match action photographed by Hirsty Productions (48)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="seven7seven" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Seven7Seven/777%2048.webp" alt="Seven7Seven FC match action photographed by Hirsty Productions (48)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="fives" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Fives/Fives%20Photo%2049.webp" alt="Fives 5-a-side football match action photographed by Hirsty Productions (49)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="seven7seven" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Seven7Seven/777%2013.webp" alt="Seven7Seven FC match action photographed by Hirsty Productions (13)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="fives" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Fives/Fives%20Photo%2050.webp" alt="Fives 5-a-side football match action photographed by Hirsty Productions (50)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="seven7seven" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Seven7Seven/777%2041.webp" alt="Seven7Seven FC match action photographed by Hirsty Productions (41)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="fives" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Fives/Fives%20Photo%2051.webp" alt="Fives 5-a-side football match action photographed by Hirsty Productions (51)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="seven7seven" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Seven7Seven/777%2025.webp" alt="Seven7Seven FC match action photographed by Hirsty Productions (25)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="fives" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Fives/Fives%20Photo%2052.webp" alt="Fives 5-a-side football match action photographed by Hirsty Productions (52)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="seven7seven" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Seven7Seven/777%2029.webp" alt="Seven7Seven FC match action photographed by Hirsty Productions (29)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="fives" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Fives/Fives%20Photo%2053.webp" alt="Fives 5-a-side football match action photographed by Hirsty Productions (53)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="seven7seven" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Seven7Seven/777%207.webp" alt="Seven7Seven FC match action photographed by Hirsty Productions (7)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="fives" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Fives/Fives%20Photo%2054.webp" alt="Fives 5-a-side football match action photographed by Hirsty Productions (54)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="seven7seven" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Seven7Seven/777%2052.webp" alt="Seven7Seven FC match action photographed by Hirsty Productions (52)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="fives" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Fives/Fives%20Photo%2055.webp" alt="Fives 5-a-side football match action photographed by Hirsty Productions (55)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="seven7seven" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Seven7Seven/777%2021.webp" alt="Seven7Seven FC match action photographed by Hirsty Productions (21)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="fives" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Fives/Fives%20Photo%2056.webp" alt="Fives 5-a-side football match action photographed by Hirsty Productions (56)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="seven7seven" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Seven7Seven/777%206.webp" alt="Seven7Seven FC match action photographed by Hirsty Productions (6)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="fives" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Fives/Fives%20Photo%2057.webp" alt="Fives 5-a-side football match action photographed by Hirsty Productions (57)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="seven7seven" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Seven7Seven/777%2012.webp" alt="Seven7Seven FC match action photographed by Hirsty Productions (12)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="fives" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Fives/Fives%20Photo%2058.webp" alt="Fives 5-a-side football match action photographed by Hirsty Productions (58)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="seven7seven" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Seven7Seven/777%201.webp" alt="Seven7Seven FC match action photographed by Hirsty Productions (1)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="fives" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Fives/Fives%20Photo%2059.webp" alt="Fives 5-a-side football match action photographed by Hirsty Productions (59)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="fives" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Fives/Fives%20Photo%2060.webp" alt="Fives 5-a-side football match action photographed by Hirsty Productions (60)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="fives" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Fives/Fives%20Photo%2061.webp" alt="Fives 5-a-side football match action photographed by Hirsty Productions (61)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="fives" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Fives/Fives%20Photo%2062.webp" alt="Fives 5-a-side football match action photographed by Hirsty Productions (62)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="fives" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Fives/Fives%20Photo%2063.webp" alt="Fives 5-a-side football match action photographed by Hirsty Productions (63)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="fives" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Fives/Fives%20Photo%2064.webp" alt="Fives 5-a-side football match action photographed by Hirsty Productions (64)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="fives" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Fives/Fives%20Photo%2065.webp" alt="Fives 5-a-side football match action photographed by Hirsty Productions (65)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="fives" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Fives/Fives%20Photo%2066.webp" alt="Fives 5-a-side football match action photographed by Hirsty Productions (66)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="fives" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Fives/Fives%20Photo%2067.webp" alt="Fives 5-a-side football match action photographed by Hirsty Productions (67)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="fives" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Fives/Fives%20Photo%2068.webp" alt="Fives 5-a-side football match action photographed by Hirsty Productions (68)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="fives" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Fives/Fives%20Photo%2069.webp" alt="Fives 5-a-side football match action photographed by Hirsty Productions (69)" width="900" height="1600" loading="lazy" decoding="async"></div>
+      <div class="masonry-item hidden" data-category="fives" onclick="openLightbox(this)"><img data-src="assets/img/webphotos/Fives/Fives%20Photo%2070.webp" alt="Fives 5-a-side football match action photographed by Hirsty Productions (70)" width="900" height="1600" loading="lazy" decoding="async"></div>
     </div>
+  </div>
+
+  <div class="load-more-wrap">
+    <p id="photo-count" aria-live="polite"></p>
+    <button id="load-more" class="load-more-btn" type="button" onclick="loadMorePhotos()">Load more photos</button>
   </div>
 
   <!-- Lightbox -->
   <div id="lightbox" class="lightbox" onclick="handleLightboxClick(event)">
-    <span class="close-lightbox">&times;</span>
-    <span class="lightbox-nav lightbox-prev" onclick="navigateLightbox(-1, event)">&#8249;</span>
+    <button type="button" class="close-lightbox" aria-label="Close">&times;</button>
+    <button type="button" class="lightbox-nav lightbox-prev" aria-label="Previous photo" onclick="navigateLightbox(-1, event)">&#8249;</button>
     <img id="lightbox-img" src="" alt="Enlarged view">
-    <span class="lightbox-nav lightbox-next" onclick="navigateLightbox(1, event)">&#8250;</span>
+    <button type="button" class="lightbox-nav lightbox-next" aria-label="Next photo" onclick="navigateLightbox(1, event)">&#8250;</button>
   </div>
 
   <script>
+    const BATCH_SIZE = 24;
+    let currentFilter = 'all';
+    let shownCount = BATCH_SIZE;
     let currentIndex = 0;
     let visibleItems = [];
 
+    function matchingItems() {
+      return Array.from(document.querySelectorAll('.masonry-item')).filter(item =>
+        currentFilter === 'all' || item.dataset.category === currentFilter
+      );
+    }
+
+    function loadImage(item) {
+      const img = item.querySelector('img');
+      if (img && img.dataset.src) {
+        img.src = img.dataset.src;
+        img.removeAttribute('data-src');
+      }
+    }
+
+    function renderPhotos() {
+      const matching = matchingItems();
+      document.querySelectorAll('.masonry-item').forEach(item => item.classList.add('hidden'));
+      matching.slice(0, shownCount).forEach(item => {
+        item.classList.remove('hidden');
+        loadImage(item);
+      });
+      const shown = Math.min(shownCount, matching.length);
+      document.getElementById('photo-count').textContent =
+        'Showing ' + shown + ' of ' + matching.length + ' photos';
+      document.getElementById('load-more').hidden = shown >= matching.length;
+    }
+
+    function loadMorePhotos() {
+      shownCount += BATCH_SIZE;
+      renderPhotos();
+    }
+
     function getVisibleItems() {
-      return Array.from(document.querySelectorAll('.masonry-item:not(.hidden)'));
+      return matchingItems().slice(0, shownCount);
     }
 
     function openLightbox(element) {
@@ -397,12 +443,21 @@
     }
 
     function showImage(index) {
-      const src = visibleItems[index].querySelector('img').src;
-      document.getElementById('lightbox-img').src = src;
+      const img = visibleItems[index].querySelector('img');
+      loadImage(visibleItems[index]);
+      const lightboxImg = document.getElementById('lightbox-img');
+      lightboxImg.src = img.dataset.src || img.src;
+      lightboxImg.alt = img.alt;
     }
 
     function navigateLightbox(direction, event) {
       event.stopPropagation();
+      const matching = matchingItems();
+      if (direction > 0 && currentIndex >= visibleItems.length - 1 && shownCount < matching.length) {
+        shownCount += BATCH_SIZE;
+        renderPhotos();
+        visibleItems = getVisibleItems();
+      }
       currentIndex = (currentIndex + direction + visibleItems.length) % visibleItems.length;
       showImage(currentIndex);
     }
@@ -419,25 +474,26 @@
     }
 
     function filterPhotos(category, btn) {
-      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
-
-      document.querySelectorAll('.masonry-item').forEach(item => {
-        if (category === 'all' || item.dataset.category === category) {
-          item.classList.remove('hidden');
-        } else {
-          item.classList.add('hidden');
-        }
+      currentFilter = category;
+      shownCount = BATCH_SIZE;
+      document.querySelectorAll('.filter-btn').forEach(b => {
+        b.classList.remove('active');
+        b.setAttribute('aria-pressed', 'false');
       });
+      btn.classList.add('active');
+      btn.setAttribute('aria-pressed', 'true');
+      renderPhotos();
     }
 
     document.addEventListener('keydown', (e) => {
       const lb = document.getElementById('lightbox');
       if (!lb.classList.contains('active')) return;
       if (e.key === 'Escape') closeLightbox();
-      if (e.key === 'ArrowRight') { currentIndex = (currentIndex + 1) % visibleItems.length; showImage(currentIndex); }
-      if (e.key === 'ArrowLeft') { currentIndex = (currentIndex - 1 + visibleItems.length) % visibleItems.length; showImage(currentIndex); }
+      if (e.key === 'ArrowRight') navigateLightbox(1, e);
+      if (e.key === 'ArrowLeft') navigateLightbox(-1, e);
     });
+
+    renderPhotos();
   </script>
 </body>
 </html>
