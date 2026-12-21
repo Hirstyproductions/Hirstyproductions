@@ -64,7 +64,7 @@
   .nav-links a:hover{color:var(--green)}
   .menu-toggle{display:none;background:none;border:1px solid #444;color:var(--text);border-radius:8px;padding:.45rem .8rem;font:inherit;cursor:pointer}
   .hero{position:relative;min-height:88vh;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden}
-  .hero-slide{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transition:opacity 1.2s ease}
+  .hero-slide{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;opacity:0;transition:opacity 1.2s ease}
   .hero-slide.active{opacity:1}
   .hero-overlay{position:absolute;inset:0;background:linear-gradient(rgba(0,0,0,.28),rgba(0,0,0,.52))}
   .hero-content{position:relative;z-index:2;padding:4rem 1.25rem;max-width:900px}
@@ -99,7 +99,8 @@
   details p{color:var(--muted);margin-top:.7rem}
   form{max-width:640px;margin:0 auto;display:grid;gap:1rem}
   label{font-weight:600;font-size:.95rem;display:grid;gap:.4rem}
-  input,select,textarea{font:inherit;padding:.85rem 1rem;border-radius:10px;border:1px solid #3a3a3a;background:#141414;color:var(--text);width:100%}
+  input,select,textarea{font:inherit;padding:.85rem 1rem;border-radius:10px;border:1px solid #3a3a3a;background:#141414;color:var(--text);width:100%;min-width:0;max-width:100%}
+  label{min-width:0}
   button.btn{cursor:pointer;font:inherit}
   .form-note{text-align:center;color:var(--muted);font-size:.9rem}
   footer{border-top:1px solid #262626;padding:2.5rem 1.25rem;text-align:center;color:var(--muted)}
@@ -129,13 +130,13 @@
 </header>
 
 <div class="hero">
-  <div class="hero-slide active" style="background-image:url('assets/img/webphotos/hero/hero1.webp')"></div>
-  <div class="hero-slide" style="background-image:url('assets/img/webphotos/hero/hero2.webp')"></div>
-  <div class="hero-slide" style="background-image:url('assets/img/webphotos/hero/hero3.webp')"></div>
-  <div class="hero-slide" style="background-image:url('assets/img/webphotos/hero/hero4.webp')"></div>
-  <div class="hero-slide" style="background-image:url('assets/img/webphotos/hero/hero5.webp')"></div>
-  <div class="hero-slide" style="background-image:url('assets/img/webphotos/hero/hero6.webp')"></div>
-  <div class="hero-slide" style="background-image:url('assets/img/webphotos/hero/hero7.webp')"></div>
+  <img class="hero-slide active" src="assets/img/webphotos/hero/hero1.webp" alt="" aria-hidden="true">
+  <img class="hero-slide" src="assets/img/webphotos/hero/hero2.webp" alt="" aria-hidden="true">
+  <img class="hero-slide" src="assets/img/webphotos/hero/hero3.webp" alt="" aria-hidden="true">
+  <img class="hero-slide" src="assets/img/webphotos/hero/hero4.webp" alt="" aria-hidden="true">
+  <img class="hero-slide" src="assets/img/webphotos/hero/hero5.webp" alt="" aria-hidden="true">
+  <img class="hero-slide" src="assets/img/webphotos/hero/hero6.webp" alt="" aria-hidden="true">
+  <img class="hero-slide" src="assets/img/webphotos/hero/hero7.webp" alt="" aria-hidden="true">
   <div class="hero-overlay"></div>
   <div class="hero-content">
     <p class="eyebrow">HIRSTY PRODUCTIONS</p>
